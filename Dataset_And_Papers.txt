@@ -1,0 +1,17 @@
+Dataset
+https://lbs.cent.uw.edu.pl/pipred
+
+
+Papers
+NetSurfP-3.0 (Høie et al., 2022)
+https://academic.oup.com/nar/article/50/W1/W510/6596854
+DLBLS_SS (Yuan et al., 2022) 
+https://pubs.rsc.org/en/content/articlehtml/2022/ra/d2ra06433b
+BiTCN+BiLSTM (Yuan, Ma & Liu, 2023)
+https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1051268/full
+ILMCNet (Dong et al., 2024)
+https://www.mdpi.com/2073-4425/15/10/1350
+CNN-SHN+Embeddings (Chatzimiltis et al., 2025)
+https://www.sciencedirect.com/science/article/pii/S2001037024004446
+Porter 6 (Mirabello & Pollastri, 2025)
+https://www.mdpi.com/1422-0067/26/1/130
